@@ -1,0 +1,29 @@
+{
+  "skill": "mao-dialectics",
+  "test_cases": [
+    {
+      "input": "analyze the principal contradiction in this project delay",
+      "should_trigger": true
+    },
+    {
+      "input": "how should we connect our theory with practice here",
+      "should_trigger": true
+    },
+    {
+      "input": "use dialectical analysis to resolve this conflict",
+      "should_trigger": true
+    },
+    {
+      "input": "what is the weather today",
+      "should_trigger": false
+    },
+    {
+      "input": "write a python function to sort a list",
+      "should_trigger": false
+    },
+    {
+      "input": "summarize the latest news",
+      "should_trigger": false
+    }
+  ]
+}

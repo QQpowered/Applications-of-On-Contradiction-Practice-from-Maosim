@@ -1,0 +1,32 @@
+{
+  "skill": "mao-dialectics",
+  "test_cases": [
+    {
+      "name": "identify_principal_contradiction",
+      "input": "A team has tight deadlines, low morale, and unclear priorities. How should we analyze this?",
+      "assertions": [
+        "Identifies a principal contradiction among the factors",
+        "States the principal aspect",
+        "Links the analysis to practical next steps that can be tested"
+      ]
+    },
+    {
+      "name": "practice_cycle_application",
+      "input": "We have a theory about why user retention is dropping. How do we verify and improve it?",
+      "assertions": [
+        "Describes moving from current practice/data to rational understanding",
+        "Includes a concrete step to return to practice for verification",
+        "Treats the understanding as revisable"
+      ]
+    },
+    {
+      "name": "avoid_dogmatism",
+      "input": "Apply the dialectical method to decide whether to expand into a new market right now.",
+      "assertions": [
+        "Grounds the analysis in specific conditions rather than general slogans",
+        "Notes the particularity of the situation",
+        "Proposes testable practical actions"
+      ]
+    }
+  ]
+}
